@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "public": true,
+  "public": false,
   "buildCommand": null,
   "outputDirectory": ".",
   "installCommand": null,
@@ -8,11 +8,15 @@
   "trailingSlash": false,
   "headers": [
     {
-      "source": "/gifs/(.*)",
+      "source": "/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
+          "value": "private, no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
         }
       ]
     }

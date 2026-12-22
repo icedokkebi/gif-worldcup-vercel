@@ -5,7 +5,13 @@
   "scripts": {
     "build": "echo 'No build needed - static site'"
   },
-  "keywords": ["gif", "worldcup", "tournament", "movies"],
+  "keywords": [
+    "gif",
+    "worldcup",
+    "tournament",
+    "movies"
+  ],
   "author": "icedokkebi",
-  "license": "MIT"
+  "license": "MIT",
+  "type": "module"
 }

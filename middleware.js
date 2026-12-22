@@ -1,6 +1,6 @@
 // Basic Auth gate for every path (site, data.json, gifs).
 // Any username is accepted; the password is checked against its SHA-256 hash.
-export const config = { matcher: '/:path*' };
+export const config = { matcher: '/:path*', runtime: 'nodejs' };
 
 const PASSWORD_SHA256 = '3b34c6906f7eece822ea010af5ad778c45f86cfbed167b84e33b9f3f293f98b8';
 
